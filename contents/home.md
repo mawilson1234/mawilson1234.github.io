@@ -11,7 +11,9 @@ My overall goal in my research is to develop our understanding of the relationsh
 
 ##### Academic history
 
-I'm an assistant professor of computational linguistics at the University of Nevada, Reno, a post I have held since 2025. I am also an affiliated assistant professor at the University of Delaware, in which capacity I've advised several graduate students. Before I came to UNR, I was a visiting assistant professor at UD, and before that, I was a post-doc in Bob Frank's computational linguistics lab at Yale. I completed my PhD at the University of Massachusetts Amherst, where my advisors were Kyle Johnson, Rajesh Bhatt, and Seth Cable. Before that, I majored in linguistics and Spanish at the University of Texas, Austin (where I grew up).
+I'm an assistant professor of computational linguistics at the University of Nevada, Reno, a post I have held since 2025. I am also an affiliated assistant professor at the University of Delaware, in which capacity I've advised several graduate students.
+
+Before I came to UNR, I was a visiting assistant professor at UD, and before that, I was a post-doc in Bob Frank's computational linguistics lab at Yale. I completed my PhD at the University of Massachusetts Amherst, where my advisors were Kyle Johnson, Rajesh Bhatt, and Seth Cable. Before that, I majored in linguistics and Spanish at the University of Texas, Austin (where I grew up).
 
 ##### Contact info
 
