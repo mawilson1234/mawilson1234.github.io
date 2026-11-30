@@ -21,8 +21,8 @@ sections:
   - id: publications
     nav: PUBLICATIONS
     title: PUBLICATIONS
-    icon: bi-file-text-fill
+    # icon: bi-file-text-fill
   - id: teaching
     nav: TEACHING
     title: TEACHING
-    icon: bi-mortarboard-fill
+    # icon: bi-mortarboard-fill
