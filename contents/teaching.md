@@ -1,3 +1,10 @@
+#### Dissertations advised
+
+- In progress (est. 2027): Gonzalo Resa Heras (University of Delaware), co-chair.
+- In progress (est. 2028): Joshua Dahl (University of Nevada, Reno), graduate school representative.
+- 2026: Daiki Asami (University of Delaware), committee member. Thesis title: _Resultatives in Japanese: Grammar and Processing_.
+- 2025: Xiaoyi Tang (University of Delaware), committee member. Thesis title: _The Time Course of the Subject Advantage in Mandarin: An Experimental and Computational Investigation_.
+
 #### 2026–2027
 
 - English 413C: Topics in Linguistics (Psycholinguistics).

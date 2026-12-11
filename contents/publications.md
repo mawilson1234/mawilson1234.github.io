@@ -4,7 +4,7 @@ You can find my full CV [here](https://mawilson1234.github.io/papers/CV.pdf).
 
 #### In preparation
 
-- *Michael Wilson* and Robert Frank. [People (but not large language models) show form-based linguistic productivity](https://lingbuzz.net/lingbuzz/010463). Submitted to _PNAS_. (The title at the link was updated for the _PNAS_ submission, but it's the same paper.)
+- *Michael Wilson* and Robert Frank. [People (but not large language models) show form-based linguistic productivity](https://lingbuzz.net/lingbuzz/010463). (The title at the link has been updated to the one here, but it's the same paper.)
 
 - *Michael Wilson* and Brian Dillon. [Alignment between thematic roles and grammatical functions facilitates sentence processing: Evidence from experiencer verbs](https://osf.io/preprints/psyarxiv/4bgq9/).
 
