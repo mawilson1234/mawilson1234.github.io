@@ -22,7 +22,6 @@
 - Linguistics 610: Syntax II (Graduate).
 - Linguistics/Cognitive Science 496/696: Psycholinguistics.
 - Linguistics 202: Science of Language.
-
 - Linguistics 890: Graduate Seminar (Perspectives on Secondary Predication).
 - Linguistics/Cognitive Science 496/696: Psycholinguistics.
 - Linguistics 202: Science of Language.
@@ -32,7 +31,6 @@
 - Linguistics 890: Graduate Seminar ((Psycho)linguistics and LLMs).
 - Linguistics 404/604: Structure of Language.
 - Linguistics 202: Science of Language.
-
 - Linguistics 890: Graduate Seminar (Topics in Argument Structure).
 - Cognitive Science 697: Experimental Linguistics.
 - Linguistics 202: Science of Language.
